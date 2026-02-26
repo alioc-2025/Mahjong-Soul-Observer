@@ -1,0 +1,54 @@
+{
+    "p1_hand": [
+        "wan_4",
+        "wan_4",
+        "wan_4",
+        "zi_nan",
+        "wan_4",
+        "tong_5",
+        "tong_6",
+        "wan_4",
+        "wan_4",
+        "tiao_9",
+        "tiao_9",
+        "zi_bei",
+        "zi_fa"
+    ],
+    "p1_furu": [],
+    "p1_river": [
+        "tong_9",
+        "tong_6",
+        "tong_4",
+        "tong_7",
+        "tong_4",
+        "tong_9",
+        "tiao_4",
+        "tiao_7",
+        "tiao_8"
+    ],
+    "p2_hand": [
+        "tong_7"
+    ],
+    "p2_furu": [
+        "tong_9"
+    ],
+    "p2_river": [],
+    "p3_hand": [
+        "tong_7",
+        "tong_9"
+    ],
+    "p3_furu": [
+        "tong_7",
+        "zi_bai"
+    ],
+    "p3_river": [],
+    "p4_hand": [
+        "tong_7"
+    ],
+    "p4_furu": [],
+    "p4_river": [
+        "tong_7",
+        "tiao_1",
+        "tiao_8"
+    ]
+}
